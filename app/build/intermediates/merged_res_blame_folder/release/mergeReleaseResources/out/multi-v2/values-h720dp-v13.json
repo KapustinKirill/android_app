@@ -1,0 +1,19 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.dhawkmail333.medreminder.app-mergeReleaseResources-63:/values-h720dp-v13/values-h720dp-v13.xml",
+            "map": [
+                {
+                    "source": "/Users/d_hawkmail333.com/.gradle/caches/transforms-4/6fe426459a643206f3d500147ed495ca/transformed/appcompat-1.6.1/res/values-h720dp-v13/values-h720dp-v13.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endColumns": "66",
+                        "endOffsets": "117"
+                    }
+                }
+            ]
+        }
+    ]
+}
